@@ -4,3 +4,5 @@
 .stfolder/
 书籍/
 规程/
+.pylibs/
+__pycache__/
