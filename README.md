@@ -1,7 +1,3 @@
----
-dg-home: true
-dg-publish: true
----
 # 介绍
 
 这是凌燕整理的高中（存疑）知识点仓库。
