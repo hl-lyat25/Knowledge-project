@@ -6,3 +6,9 @@
 规程/
 .pylibs/
 __pycache__/
+
+# Quartz 构建产物与依赖（不上传）
+public/
+node_modules/
+.quartz/
+.obsidian
